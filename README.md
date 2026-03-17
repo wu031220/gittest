@@ -1,2 +1,1 @@
-# Git Practice
-Some content
+Master line
